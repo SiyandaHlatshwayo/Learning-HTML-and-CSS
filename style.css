@@ -1,0 +1,28 @@
+.Pictures img{
+width: 100%;
+}
+#Menu{
+    width: 100%;
+    height: 40px;
+    background-color: #090dd4;
+    padding-top: 18px;
+
+}
+#Menu a{
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+}
+
+#Menu a:hover{
+    color: #5077bd;
+
+}
+h2{
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
